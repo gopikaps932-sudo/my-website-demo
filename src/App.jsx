@@ -1,52 +1,31 @@
 
-import About from "./components/About";
-import Contact from "./components/Contact";
-import Footer from "./components/Footer";
-import Skills from "./components/Skills";
-import Projects from "./components/Project";
-import Navbar from "./components/Navbar";
+import { BrowserRouter, Routes, Route } from "react-router-dom";
+
+import Navbar from "./components/navbar";
+import About from "./components/about";
+import Skills from "./components/skills";
+import Projects from "./components/project";
+import Contact from "./components/contact";
+import Footer from "./components/footer";
+import Home from "./pages/home";
+
 import "./App.css";
 
 function App() {
   return (
-    <div>
+    <BrowserRouter>
       <Navbar />
 
-      <section id="home" className="hero">
-        
-        <p className="hero-tag">
-          WELCOME TO MY WEBSITE
-        </p>
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/about" element={<About />} />
+        <Route path="/skills" element={<Skills />} />
+        <Route path="/projects" element={<Projects />} />
+        <Route path="/contact" element={<Contact />} />
+      </Routes>
 
-        <h1>
-          Hi, I'm <span>Gopika</span>
-        </h1>
-
-        <h2>Computer Science Student</h2>
-
-        <p className="hero-description">
-          I am passionate about programming,
-          web development, and artificial intelligence.
-          I enjoy learning new technologies and
-          building creative solutions.
-        </p>
-
-        <div className="hero-buttons">
-          <a href="#projects" className="primary-button">
-            View My Projects
-          </a>
-
-          <a href="#contact" className="secondary-button">
-            Contact Me
-          </a>
-        </div>
-      </section>
-      <About />
-<Skills />
-<Projects />
-<Contact />
-<Footer />
-    </div>
+      <Footer />
+    </BrowserRouter>
   );
 }
 
