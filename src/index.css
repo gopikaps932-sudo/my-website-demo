@@ -1,38 +1,48 @@
-```html
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
 
-    <!-- Mobile Responsive Settings -->
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
 
-    <!-- Website Title -->
-    <title>Gopika | Portfolio</title>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
 
-    <!-- Website Description -->
-    <meta
-      name="description"
-      content="Welcome to Gopika's portfolio. Explore my skills, projects, and journey as a Computer Science student."
-    />
+html {
+  scroll-behavior: smooth;
+  width: 100%;
+}
 
-    <!-- Theme Color -->
-    <meta name="theme-color" content="#0b1020" />
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #0b1020;
+  color: #f8fafc;
+  line-height: 1.6;
+  min-height: 100vh;
+  width: 100%;
+  overflow-x: hidden;
+}
 
-    <!-- Google Font -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
 
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
-      rel="stylesheet"
-    />
-  </head>
+a {
+  text-decoration: none;
+  color: inherit;
+}
 
-  <body>
-    <div id="root"></div>
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
 
-    <script type="module" src="/src/main.jsx"></script>
-  </body>
-</html>
-```
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+::selection {
+  background: #8b5cf6;
+  color: white;
+}

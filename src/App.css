@@ -1503,3 +1503,548 @@
     padding: 13px;
   }
 }
+
+/* ==========================================
+   GLOBAL RESPONSIVE SETTINGS
+========================================== */
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+img,
+video,
+iframe {
+  max-width: 100%;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+  max-width: 100%;
+}
+
+.home-page,
+.about-page,
+.skills-page,
+.projects-page,
+.contact-page {
+  width: 100%;
+  min-width: 0;
+}
+
+.hero-content,
+.about-intro,
+.skills-hero,
+.projects-hero,
+.contact-hero,
+.contact-layout > *,
+.learning-section > *,
+.project-card,
+.skill-category-card {
+  min-width: 0;
+}
+
+p,
+h1,
+h2,
+h3,
+a,
+span {
+  overflow-wrap: anywhere;
+}
+
+/* ==========================================
+   MEDIUM LAPTOPS AND DESKTOPS
+========================================== */
+
+@media (max-width: 1100px) {
+  .navbar {
+    padding-left: 5%;
+    padding-right: 5%;
+  }
+
+  .nav-links {
+    gap: 22px;
+  }
+
+  .home-page,
+  .about-page,
+  .skills-page,
+  .projects-page,
+  .contact-page {
+    padding-left: 6%;
+    padding-right: 6%;
+  }
+
+  .about-hero {
+    gap: 35px;
+  }
+
+  .learning-section,
+  .contact-layout {
+    gap: 30px;
+  }
+}
+
+/* ==========================================
+   TABLETS AND SMALL LAPTOPS
+========================================== */
+
+@media (max-width: 850px) {
+  .navbar {
+    min-height: 72px;
+    padding: 14px 5%;
+  }
+
+  .home-page {
+    min-height: auto;
+    gap: 35px;
+    padding-top: 55px;
+    padding-bottom: 65px;
+  }
+
+  .about-page,
+  .skills-page,
+  .projects-page,
+  .contact-page {
+    padding-top: 48px;
+    padding-bottom: 48px;
+  }
+
+  .about-hero {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .about-profile {
+    grid-row: 1;
+  }
+
+  .skills-grid,
+  .project-cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .learning-section {
+    grid-template-columns: 1fr;
+    margin-top: 65px;
+  }
+
+  .contact-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .project-cta {
+    align-items: flex-start;
+  }
+}
+
+/* ==========================================
+   MOBILE NAVIGATION AND PHONES
+========================================== */
+
+@media (max-width: 768px) {
+  .navbar {
+    position: sticky;
+    top: 0;
+    min-height: 66px;
+    padding: 12px 5%;
+  }
+
+  .menu-toggle {
+    display: block;
+    min-width: 42px;
+    min-height: 42px;
+    padding: 4px 8px;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    width: 100%;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding: 8px 0 14px;
+    background: #11182d;
+    border-top: 1px solid #303750;
+    box-shadow: 0 14px 25px #0005;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .nav-links a {
+    display: block;
+    width: 100%;
+    padding: 13px 20px;
+    text-align: center;
+    font-size: 15px;
+  }
+
+  .home-page {
+    flex-direction: column-reverse;
+    text-align: center;
+    padding: 45px 6% 55px;
+  }
+
+  .hero-content {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .hero-content h1 {
+    font-size: clamp(36px, 9vw, 54px);
+    line-height: 1.12;
+    letter-spacing: -1px;
+  }
+
+  .hero-content h2 {
+    font-size: clamp(18px, 5vw, 23px);
+  }
+
+  .hero-description {
+    margin: 20px auto 26px;
+    font-size: 14px;
+    line-height: 1.8;
+  }
+
+  .hero-buttons,
+  .hero-social,
+  .about-buttons {
+    justify-content: center;
+  }
+
+  .hero-visual {
+    width: min(260px, 75vw);
+    height: min(260px, 75vw);
+  }
+
+  .hero-avatar {
+    width: min(190px, 55vw);
+    height: min(190px, 55vw);
+  }
+
+  .hero-avatar span {
+    font-size: clamp(65px, 18vw, 85px);
+  }
+
+  .floating-card {
+    right: -5px;
+    bottom: 5px;
+    padding: 10px 13px;
+  }
+
+  .about-intro h1,
+  .skills-hero h1,
+  .projects-hero h1,
+  .contact-hero h1 {
+    font-size: clamp(36px, 9vw, 54px);
+    letter-spacing: -1px;
+  }
+
+  .about-intro h2,
+  .skills-section-heading h2,
+  .learning-text h2,
+  .project-section-heading h2,
+  .contact-details h2,
+  .contact-form-card h2 {
+    font-size: clamp(22px, 6vw, 28px);
+  }
+
+  .about-description,
+  .skills-hero > p:not(.skills-tag),
+  .projects-hero > p:not(.projects-tag),
+  .contact-hero > p:not(.contact-tag) {
+    font-size: 14px;
+    line-height: 1.8;
+  }
+
+  .skills-grid,
+  .project-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .skill-category-card,
+  .project-info {
+    padding: 23px;
+  }
+
+  .project-visual {
+    height: 190px;
+  }
+
+  .project-description {
+    min-height: 0;
+  }
+
+  .project-cta {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 28px;
+    margin-top: 55px;
+  }
+
+  .project-cta h2 {
+    font-size: clamp(23px, 6vw, 28px);
+  }
+
+  .project-cta-icon {
+    display: none;
+  }
+
+  .contact-form-card {
+    padding: 25px;
+  }
+
+  .contact-footer-message {
+    padding-top: 55px;
+  }
+}
+
+/* ==========================================
+   SMALL MOBILE PHONES
+========================================== */
+
+@media (max-width: 480px) {
+  .navbar {
+    padding-left: 18px;
+    padding-right: 18px;
+  }
+
+  .logo {
+    font-size: 27px;
+  }
+
+  .home-page,
+  .about-page,
+  .skills-page,
+  .projects-page,
+  .contact-page {
+    padding-left: 18px;
+    padding-right: 18px;
+  }
+
+  .hero-tag,
+  .about-tag,
+  .skills-tag,
+  .projects-tag,
+  .contact-tag {
+    font-size: 10px;
+    letter-spacing: 2px;
+  }
+
+  .hero-content h1 {
+    font-size: clamp(33px, 10vw, 43px);
+  }
+
+  .hero-social {
+    flex-wrap: wrap;
+    row-gap: 7px;
+    margin-top: 30px;
+  }
+
+  .hero-buttons a,
+  .about-buttons a,
+  .skills-button,
+  .project-contact-btn {
+    max-width: 100%;
+    text-align: center;
+  }
+
+  .interest-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .education-card {
+    flex-wrap: wrap;
+    padding: 20px;
+  }
+
+  .education-status {
+    margin-left: 0;
+  }
+
+  .skill-category-card {
+    padding: 20px;
+  }
+
+  .skill-card-top {
+    gap: 12px;
+  }
+
+  .skill-level {
+    font-size: 8px;
+    padding: 6px 9px;
+  }
+
+  .learning-section {
+    padding: 20px;
+  }
+
+  .learning-item {
+    align-items: flex-start;
+    flex-wrap: wrap;
+    padding: 15px;
+  }
+
+  .learning-status {
+    margin-left: 0;
+    width: 100%;
+  }
+
+  .project-section-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .project-info {
+    padding: 20px;
+  }
+
+  .project-title-row {
+    align-items: flex-start;
+  }
+
+  .project-title-row h3 {
+    font-size: 19px;
+  }
+
+  .contact-form-card {
+    padding: 20px;
+  }
+
+  .contact-info-card {
+    align-items: flex-start;
+    gap: 12px;
+    padding: 15px;
+  }
+
+  .contact-info-icon {
+    width: 42px;
+    height: 42px;
+    flex: 0 0 42px;
+    font-size: 18px;
+  }
+
+  .contact-info-card h3 {
+    font-size: 13px;
+  }
+
+  .contact-form input,
+  .contact-form textarea {
+    font-size: 16px;
+  }
+
+  .contact-submit-btn {
+    width: 100%;
+  }
+}
+
+/* ==========================================
+   VERY SMALL PHONES
+========================================== */
+
+@media (max-width: 360px) {
+  .hero-content h1,
+  .about-intro h1,
+  .skills-hero h1,
+  .projects-hero h1,
+  .contact-hero h1 {
+    font-size: 32px;
+  }
+
+  .hero-visual {
+    width: 220px;
+    height: 220px;
+  }
+
+  .hero-avatar {
+    width: 165px;
+    height: 165px;
+  }
+
+  .hero-avatar span {
+    font-size: 70px;
+  }
+
+  .floating-card {
+    right: 0;
+    font-size: 10px;
+  }
+
+  .contact-form-card,
+  .learning-section,
+  .project-cta {
+    padding: 17px;
+  }
+}
+
+/* FIX NAVBAR FOR LAPTOP AND DESKTOP */
+
+@media (min-width: 769px) {
+  .navbar {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 5%;
+    flex-wrap: nowrap;
+  }
+
+  .logo {
+    flex-shrink: 0;
+    margin-right: 30px;
+  }
+
+  .nav-links {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-end;
+    gap: clamp(16px, 2.5vw, 32px);
+    margin-left: auto;
+  }
+
+  .nav-links a {
+    white-space: nowrap;
+    font-size: clamp(13px, 1.1vw, 15px);
+  }
+
+  .menu-toggle {
+    display: none;
+  }
+}
+
+/* TABLET NAVBAR */
+
+@media (min-width: 769px) and (max-width: 900px) {
+  .navbar {
+    padding-left: 3%;
+    padding-right: 3%;
+  }
+
+  .logo {
+    margin-right: 15px;
+  }
+
+  .nav-links {
+    gap: 14px;
+  }
+}
